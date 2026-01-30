@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+
+    <link rel="website icon" href="images/Logo.png" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="animation.css" />
+    <link rel="stylesheet" href="utility.css" />
+    <link rel="stylesheet" href="style.css" />
+    <style></style>
+  </head>
+  <body>
+    <!-- ====NavBar==== -->
+    <header>
+      <nav class="head flex aCent">
+        <div class="logo">
+          <img src="images/Logo.png" alt="" />
+          <h1>Portfolio</h1>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul class="flex aCent jCent">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#project">Projects</a></li>
+          <li><a href="#other">Other</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <div class="toggle-switch">
+            <label class="switch-label">
+              <input type="checkbox" class="checkbox" />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </ul>
+      </nav>
+    </header>
+    <!-- ====Main==== -->
+    <main>
+      <!-- ====Home==== -->
+      <section id="home" class="home flex jCent aCent">
+        <div class="left1 box1">
+          <p>Hi, My Name is</p>
+          <span>Asjad H. Kapoor</span>
+          <p>& I'm a</p>
+          <span id="element"></span>
+        </div>
+        <div class="right1 box1">
+          <img src="images/myAvatar.png" alt="" />
+        </div>
+      </section>
+      <hr />
+      <section id="about" class="about flex jCent aCent">
+        <div class="aboutInfo">
+          <p>
+            I'm a self-learning web developer focused on building clean,
+            responsive interfaces and learning how modern web applications work
+            from front to back. I enjoy turning ideas into real projects and
+            improving my skills by building, breaking, and rebuilding things.
+          </p>
+        </div>
+
+        <div class="skillCont flex jCent aCent">
+          <h2>My Skills</h2>
+
+          <div class="SCardContain flex jCent aCent"></div>
+        </div>
+      </section>
+      <hr />
+      <section id="project" class="WProjects">
+        <div class="Ptext">
+          <h3>Things I've Built</h3>
+          <h1>Projects</h1>
+          <p>A few things I've built while learning and experimenting</p>
+        </div>
+        <div class="projectCont">
+          <div class="project"></div>
+        </div>
+      </section>
+      <hr />
+      <section id="other" class="Arts">
+        <div class="atext">
+          <h3>Creative Skills</h3>
+          <h1>Anime Illustrations</h1>
+        </div>
+        <div class="artCont flex jCent aCent">
+          <div class="artCard">
+            <img src="images/Art1.png" alt="" />
+          </div>
+          <div class="artCard">
+            <img src="images/Art2.png" alt="" />
+          </div>
+          <div class="artCard">
+            <img src="images/Art3.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+      <hr />
+      <section id="contact" class="contact">
+        <div class="contactText">
+          <h1>Connect</h1>
+        </div>
+
+        <div class="socialWrapper">
+          <div class="socialMain">
+            <div class="up">
+              <a
+                href="https://www.instagram.com/asjad_kapoor/"
+                target="_blank"
+                aria-label="Instagram"
+                class="card card1"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/"
+                target="_blank"
+                aria-label="LinkedIn"
+                class="card card2"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+
+            <div class="down">
+              <a
+                href="https://github.com/akapoor18"
+                target="_blank"
+                aria-label="GitHub"
+                class="card card3"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a
+                href="mailto:asjad.kapoor@gmail.com"
+                aria-label="Email"
+                class="card card4"
+              >
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="contactText">
+          <p>
+            Currently open for:<br />
+            Frontend Development • UI Design • Art Illustrations
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="footer flex aCent">
+      <p>&copy; 2026 Asjad H. Kapoor. All rights reserved.</p>
+      <div class="footerLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#project">Projects</a>
+        <a href="#other">Art</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </footer>
+
+    <div id="cursor-dot"></div>
+    <div id="cursor-border"></div>
+    <!-- ====Script==== -->
+    <script src="cursor.js"></script>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
